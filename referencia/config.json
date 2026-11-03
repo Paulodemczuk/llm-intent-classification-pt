@@ -1,0 +1,1495 @@
+{
+  "dataset_sha256": "af89ce740b98e8fe73a0fb3ba69a296837910f037e954b87409ef41d467d3da0",
+  "split": "test",
+  "limit_per_class": 0,
+  "scenarios": [
+    "alarm",
+    "calendar"
+  ],
+  "labels": [
+    "alarm_query",
+    "alarm_remove",
+    "alarm_set",
+    "calendar_query",
+    "calendar_remove",
+    "calendar_set"
+  ],
+  "target_ids": [
+    "8058",
+    "7697",
+    "399",
+    "7975",
+    "6162",
+    "4319",
+    "8413",
+    "9011",
+    "4654",
+    "7916",
+    "7455",
+    "8390",
+    "8867",
+    "9116",
+    "8967",
+    "1982",
+    "7751",
+    "8056",
+    "9019",
+    "7294",
+    "8414",
+    "6964",
+    "7660",
+    "7863",
+    "2870",
+    "8436",
+    "7563",
+    "6761",
+    "7741",
+    "9035",
+    "7314",
+    "8044",
+    "7039",
+    "2983",
+    "8888",
+    "4776",
+    "8300",
+    "3695",
+    "6755",
+    "7889",
+    "7596",
+    "9137",
+    "7946",
+    "8426",
+    "8125",
+    "7539",
+    "7570",
+    "7073",
+    "8347",
+    "8150",
+    "612",
+    "10832",
+    "8388",
+    "8992",
+    "5116",
+    "8795",
+    "13177",
+    "7319",
+    "7113",
+    "7461",
+    "8469",
+    "6892",
+    "1675",
+    "8042",
+    "1658",
+    "8882",
+    "6789",
+    "8672",
+    "7025",
+    "8539",
+    "939",
+    "8765",
+    "6856",
+    "8140",
+    "7971",
+    "7980",
+    "8667",
+    "8868",
+    "9103",
+    "7232",
+    "3702",
+    "2673",
+    "9074",
+    "7820",
+    "13457",
+    "8248",
+    "7956",
+    "8731",
+    "4589",
+    "5902",
+    "5043",
+    "8525",
+    "8284",
+    "8958",
+    "8496",
+    "940",
+    "6370",
+    "7583",
+    "7808",
+    "7966",
+    "8694",
+    "9095",
+    "8520",
+    "7293",
+    "5623",
+    "7257",
+    "8165",
+    "7778",
+    "7927",
+    "6923",
+    "1774",
+    "8366",
+    "3761",
+    "6850",
+    "9059",
+    "7870",
+    "8948",
+    "8013",
+    "796",
+    "9194",
+    "2957",
+    "8431",
+    "9014",
+    "7000",
+    "7712",
+    "8880",
+    "6539",
+    "8791",
+    "7380",
+    "9197",
+    "6974",
+    "1635",
+    "4145",
+    "9110",
+    "8302",
+    "4930",
+    "7918",
+    "6902",
+    "7892",
+    "7847",
+    "7662",
+    "8466",
+    "3398",
+    "8461",
+    "7397",
+    "7690",
+    "7970",
+    "8825",
+    "8562",
+    "6798",
+    "8975",
+    "7693",
+    "8409",
+    "6713",
+    "7181",
+    "6746",
+    "6937",
+    "4130",
+    "8453",
+    "4673",
+    "7316",
+    "7289",
+    "8280",
+    "7726",
+    "7140",
+    "8570",
+    "7844",
+    "8904",
+    "8631",
+    "7004",
+    "8679",
+    "8828",
+    "8110",
+    "3884",
+    "0",
+    "4848",
+    "7122",
+    "201",
+    "7768",
+    "6936",
+    "6973",
+    "8460",
+    "9061",
+    "7549",
+    "8126",
+    "3694",
+    "15792",
+    "6836",
+    "11180",
+    "8781",
+    "8245",
+    "8985",
+    "7953",
+    "6725",
+    "7189",
+    "7609",
+    "2985",
+    "2134",
+    "8762",
+    "8204",
+    "8430",
+    "7922",
+    "7711",
+    "9156",
+    "7890",
+    "9153",
+    "6967",
+    "4375",
+    "9149",
+    "7014",
+    "7531",
+    "7287",
+    "7556",
+    "3212",
+    "9114",
+    "7654",
+    "7500",
+    "8442",
+    "8415",
+    "5974",
+    "8925",
+    "5635",
+    "6928",
+    "6785",
+    "8977",
+    "5122",
+    "7161",
+    "8119",
+    "8474",
+    "8907",
+    "8004",
+    "9198",
+    "8642",
+    "6806",
+    "8290",
+    "8741",
+    "8535",
+    "8129",
+    "6815",
+    "7278",
+    "4921",
+    "6801",
+    "8916",
+    "7836",
+    "8824",
+    "2167",
+    "8055",
+    "7777",
+    "7762",
+    "6729",
+    "7152",
+    "8653",
+    "7628",
+    "8618",
+    "8261",
+    "3600",
+    "8037",
+    "7120",
+    "7919",
+    "8148",
+    "9054",
+    "1205",
+    "8516",
+    "63",
+    "7902",
+    "8635",
+    "7730",
+    "7686",
+    "3162",
+    "8230",
+    "7194",
+    "6980",
+    "7528",
+    "2166",
+    "6958",
+    "8410",
+    "6726",
+    "6897",
+    "7450",
+    "8029",
+    "6747",
+    "8939",
+    "7567",
+    "7199",
+    "7565",
+    "7542",
+    "5568",
+    "9009",
+    "7680",
+    "3213",
+    "2564",
+    "8732",
+    "8206",
+    "7878",
+    "3435",
+    "8107",
+    "7843",
+    "7185",
+    "6101",
+    "7141",
+    "7978",
+    "7449",
+    "7046",
+    "3161",
+    "7891",
+    "8084",
+    "1264",
+    "8670",
+    "8856",
+    "5365",
+    "8681",
+    "7258",
+    "8900",
+    "7894",
+    "6962",
+    "7908",
+    "920",
+    "8241",
+    "884",
+    "8001",
+    "7477",
+    "1483",
+    "8035",
+    "5292",
+    "10772",
+    "8289",
+    "9187",
+    "8553",
+    "7057",
+    "7955",
+    "8358",
+    "1913",
+    "1862",
+    "9030",
+    "7266",
+    "8666",
+    "7295",
+    "7196",
+    "8774",
+    "8782",
+    "861",
+    "6819",
+    "8568",
+    "9053",
+    "8269",
+    "5051",
+    "1719",
+    "508",
+    "4017",
+    "7912",
+    "8276",
+    "3986",
+    "7718",
+    "8260",
+    "8912",
+    "6732",
+    "9175",
+    "6744",
+    "7467",
+    "8853",
+    "8906",
+    "7224",
+    "9112",
+    "8394",
+    "4601",
+    "7080",
+    "7061",
+    "8846",
+    "7993",
+    "7151",
+    "7606",
+    "7664",
+    "7559",
+    "13178",
+    "6891",
+    "862",
+    "7503",
+    "8914",
+    "8043",
+    "8978",
+    "7013",
+    "61",
+    "8116",
+    "7292",
+    "8730",
+    "9088",
+    "7355",
+    "9193",
+    "7524",
+    "8598",
+    "7117",
+    "7981",
+    "9124",
+    "8387",
+    "8769",
+    "6083",
+    "8005",
+    "6901",
+    "1454",
+    "7098",
+    "7291",
+    "8857",
+    "7502",
+    "7209",
+    "6860",
+    "8494",
+    "8674",
+    "5475",
+    "8579",
+    "7044",
+    "6997",
+    "8541",
+    "8640",
+    "560",
+    "8960",
+    "8294",
+    "7817",
+    "7851",
+    "6992",
+    "7170",
+    "5006",
+    "1452",
+    "7520",
+    "15305",
+    "4890",
+    "8559",
+    "6959",
+    "6994",
+    "8251",
+    "7879",
+    "9015",
+    "2168",
+    "8766",
+    "2334",
+    "8771",
+    "7087",
+    "7598",
+    "4851",
+    "8079",
+    "7496",
+    "6878",
+    "8404",
+    "8345",
+    "8498",
+    "5103",
+    "8767",
+    "8968",
+    "9062",
+    "8188",
+    "7774",
+    "6909",
+    "5082",
+    "8651",
+    "8336",
+    "8990",
+    "7463",
+    "533",
+    "8073",
+    "7767",
+    "1646",
+    "8449",
+    "8085",
+    "7613",
+    "6764",
+    "6918",
+    "6946",
+    "9107",
+    "9043",
+    "7499",
+    "7100",
+    "7557",
+    "6722",
+    "9182",
+    "3870",
+    "6865",
+    "8182",
+    "7111",
+    "6926",
+    "4712",
+    "3886",
+    "4121",
+    "9121",
+    "6774",
+    "3829",
+    "8949",
+    "8585",
+    "9155",
+    "7262",
+    "59",
+    "7655",
+    "4081",
+    "6968",
+    "7219",
+    "7569",
+    "7666",
+    "3771",
+    "174",
+    "7055"
+  ],
+  "demonstrations": {
+    "zero": [],
+    "few_42": [
+      {
+        "id": "7828",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "calendar",
+        "intent": "calendar_query",
+        "utt": "o que fazer a seguir",
+        "annot_utt": "o que fazer a seguir",
+        "worker_id": "12",
+        "slot_method": [],
+        "judgments": [
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 2,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "14",
+            "intent_score": 1,
+            "slots_score": 2,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "9",
+            "intent_score": 2,
+            "slots_score": 2,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "1183",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "alarm",
+        "intent": "alarm_remove",
+        "utt": "meia-noite removido",
+        "annot_utt": "[time : meia-noite] removido",
+        "worker_id": "8",
+        "slot_method": [
+          {
+            "slot": "time",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "8",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 1,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "6",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 1,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "3766",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "alarm",
+        "intent": "alarm_set",
+        "utt": "define um alarme para mim amanhã",
+        "annot_utt": "define um alarme para mim [date : amanhã]",
+        "worker_id": "8",
+        "slot_method": [
+          {
+            "slot": "date",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "3",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 3,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "6",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "7759",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "calendar",
+        "intent": "calendar_remove",
+        "utt": "por favor remover esse evento do meu calendário",
+        "annot_utt": "por favor remover esse evento do meu calendário",
+        "worker_id": "6",
+        "slot_method": [],
+        "judgments": [
+          {
+            "worker_id": "14",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "0",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "2135",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "alarm",
+        "intent": "alarm_query",
+        "utt": "quando é o próximo alarme",
+        "annot_utt": "quando é o próximo alarme",
+        "worker_id": "14",
+        "slot_method": [],
+        "judgments": [
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 2,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "6",
+            "intent_score": 1,
+            "slots_score": 2,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "8",
+            "intent_score": 1,
+            "slots_score": 2,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "7127",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "calendar",
+        "intent": "calendar_set",
+        "utt": "define um lembrete hoje à uma da tarde para enviar a apresentação",
+        "annot_utt": "define um lembrete [date : hoje] à [time : uma da tarde] para [event_name : enviar a apresentação]",
+        "worker_id": "12",
+        "slot_method": [
+          {
+            "slot": "date",
+            "method": "translation"
+          },
+          {
+            "slot": "time",
+            "method": "translation"
+          },
+          {
+            "slot": "event_name",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "9",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "14",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      }
+    ],
+    "few_43": [
+      {
+        "id": "8406",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "calendar",
+        "intent": "calendar_remove",
+        "utt": "apagar todos os eventos do meu calendário amanhã",
+        "annot_utt": "apagar todos os eventos do meu calendário [date : amanhã]",
+        "worker_id": "14",
+        "slot_method": [
+          {
+            "slot": "date",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "3",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "2",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "4015",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "alarm",
+        "intent": "alarm_remove",
+        "utt": "remover o meu alarme para acordar",
+        "annot_utt": "remover o meu alarme para [alarm_type : acordar]",
+        "worker_id": "14",
+        "slot_method": [
+          {
+            "slot": "alarm_type",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "6",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "2",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "2718",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "alarm",
+        "intent": "alarm_set",
+        "utt": "acorda-me às cinco e trinta",
+        "annot_utt": "acorda-me às [time : cinco e trinta]",
+        "worker_id": "14",
+        "slot_method": [
+          {
+            "slot": "time",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "2",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 1,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "6",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 1,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "8742",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "calendar",
+        "intent": "calendar_query",
+        "utt": "o que tenho planeado para a próxima segunda feira do meio dia às três",
+        "annot_utt": "o que tenho planeado para a próxima [date : segunda feira] do [time : meio dia] às [time : três]",
+        "worker_id": "6",
+        "slot_method": [
+          {
+            "slot": "date",
+            "method": "translation"
+          },
+          {
+            "slot": "time",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "3",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 3,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "0",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "1484",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "alarm",
+        "intent": "alarm_query",
+        "utt": "rever os meus alarmes",
+        "annot_utt": "rever os meus alarmes",
+        "worker_id": "14",
+        "slot_method": [],
+        "judgments": [
+          {
+            "worker_id": "6",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "2",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 1,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "8806",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "calendar",
+        "intent": "calendar_set",
+        "utt": "lembrar-me da minha reunião de segunda-feira com peter francis quinze minutos antes da reunião",
+        "annot_utt": "lembrar-me da minha [event_name : reunião] de [date : segunda-feira] com [person : peter francis] [time : quinze minutos] antes da reunião",
+        "worker_id": "14",
+        "slot_method": [
+          {
+            "slot": "date",
+            "method": "translation"
+          },
+          {
+            "slot": "event_name",
+            "method": "translation"
+          },
+          {
+            "slot": "person",
+            "method": "translation"
+          },
+          {
+            "slot": "time",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "2",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 1,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "14",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      }
+    ],
+    "few_44": [
+      {
+        "id": "7790",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "calendar",
+        "intent": "calendar_set",
+        "utt": "lembra-me da reunião de negócios às onze da manhã por favor",
+        "annot_utt": "lembra-me da [event_name : reunião de negócios] às [time : onze da manhã] por favor",
+        "worker_id": "8",
+        "slot_method": [
+          {
+            "slot": "time",
+            "method": "localization"
+          },
+          {
+            "slot": "event_name",
+            "method": "localization"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "0",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 1,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "2",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 1,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "7390",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "calendar",
+        "intent": "calendar_remove",
+        "utt": "cancelar a consulta com o dentista esta semana",
+        "annot_utt": "cancelar a [event_name : consulta com o dentista] [date : esta semana]",
+        "worker_id": "14",
+        "slot_method": [
+          {
+            "slot": "event_name",
+            "method": "translation"
+          },
+          {
+            "slot": "date",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "14",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "2",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "0",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "7221",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "calendar",
+        "intent": "calendar_query",
+        "utt": "a minha reunião de hoje foi reagendada",
+        "annot_utt": "a minha [event_name : reunião] de [date : hoje] foi reagendada",
+        "worker_id": "14",
+        "slot_method": [
+          {
+            "slot": "event_name",
+            "method": "translation"
+          },
+          {
+            "slot": "date",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "2",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "3",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 3,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "5668",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "alarm",
+        "intent": "alarm_query",
+        "utt": "depois toca em ok",
+        "annot_utt": "depois toca em ok",
+        "worker_id": "14",
+        "slot_method": [],
+        "judgments": [
+          {
+            "worker_id": "6",
+            "intent_score": 0,
+            "slots_score": 2,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "3",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 3,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "6837",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "alarm",
+        "intent": "alarm_set",
+        "utt": "define um alarme para as aulas de dança duas horas antes de as aulas começarem",
+        "annot_utt": "define um alarme para as [event_name : aulas de dança] [time : duas horas] antes de as aulas começarem",
+        "worker_id": "8",
+        "slot_method": [
+          {
+            "slot": "event_name",
+            "method": "translation"
+          },
+          {
+            "slot": "time",
+            "method": "translation"
+          }
+        ],
+        "judgments": [
+          {
+            "worker_id": "8",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "6",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      },
+      {
+        "id": "5868",
+        "locale": "pt-PT",
+        "partition": "train",
+        "scenario": "alarm",
+        "intent": "alarm_remove",
+        "utt": "repõe o alarme",
+        "annot_utt": "repõe o alarme",
+        "worker_id": "8",
+        "slot_method": [],
+        "judgments": [
+          {
+            "worker_id": "6",
+            "intent_score": 0,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "12",
+            "intent_score": 1,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          },
+          {
+            "worker_id": "2",
+            "intent_score": 0,
+            "slots_score": 1,
+            "grammar_score": 4,
+            "spelling_score": 2,
+            "language_identification": "target"
+          }
+        ]
+      }
+    ]
+  },
+  "prompt_examples": {
+    "zero": [
+      {
+        "role": "system",
+        "content": "Classifica a intenção do comando de um assistente virtual. Responde apenas com um dos seguintes rótulos, sem explicação: alarm_query, alarm_remove, alarm_set, calendar_query, calendar_remove, calendar_set"
+      }
+    ],
+    "few_42": [
+      {
+        "role": "system",
+        "content": "Classifica a intenção do comando de um assistente virtual. Responde apenas com um dos seguintes rótulos, sem explicação: alarm_query, alarm_remove, alarm_set, calendar_query, calendar_remove, calendar_set"
+      },
+      {
+        "role": "user",
+        "content": "o que fazer a seguir"
+      },
+      {
+        "role": "assistant",
+        "content": "calendar_query"
+      },
+      {
+        "role": "user",
+        "content": "meia-noite removido"
+      },
+      {
+        "role": "assistant",
+        "content": "alarm_remove"
+      },
+      {
+        "role": "user",
+        "content": "define um alarme para mim amanhã"
+      },
+      {
+        "role": "assistant",
+        "content": "alarm_set"
+      },
+      {
+        "role": "user",
+        "content": "por favor remover esse evento do meu calendário"
+      },
+      {
+        "role": "assistant",
+        "content": "calendar_remove"
+      },
+      {
+        "role": "user",
+        "content": "quando é o próximo alarme"
+      },
+      {
+        "role": "assistant",
+        "content": "alarm_query"
+      },
+      {
+        "role": "user",
+        "content": "define um lembrete hoje à uma da tarde para enviar a apresentação"
+      },
+      {
+        "role": "assistant",
+        "content": "calendar_set"
+      }
+    ],
+    "few_43": [
+      {
+        "role": "system",
+        "content": "Classifica a intenção do comando de um assistente virtual. Responde apenas com um dos seguintes rótulos, sem explicação: alarm_query, alarm_remove, alarm_set, calendar_query, calendar_remove, calendar_set"
+      },
+      {
+        "role": "user",
+        "content": "apagar todos os eventos do meu calendário amanhã"
+      },
+      {
+        "role": "assistant",
+        "content": "calendar_remove"
+      },
+      {
+        "role": "user",
+        "content": "remover o meu alarme para acordar"
+      },
+      {
+        "role": "assistant",
+        "content": "alarm_remove"
+      },
+      {
+        "role": "user",
+        "content": "acorda-me às cinco e trinta"
+      },
+      {
+        "role": "assistant",
+        "content": "alarm_set"
+      },
+      {
+        "role": "user",
+        "content": "o que tenho planeado para a próxima segunda feira do meio dia às três"
+      },
+      {
+        "role": "assistant",
+        "content": "calendar_query"
+      },
+      {
+        "role": "user",
+        "content": "rever os meus alarmes"
+      },
+      {
+        "role": "assistant",
+        "content": "alarm_query"
+      },
+      {
+        "role": "user",
+        "content": "lembrar-me da minha reunião de segunda-feira com peter francis quinze minutos antes da reunião"
+      },
+      {
+        "role": "assistant",
+        "content": "calendar_set"
+      }
+    ],
+    "few_44": [
+      {
+        "role": "system",
+        "content": "Classifica a intenção do comando de um assistente virtual. Responde apenas com um dos seguintes rótulos, sem explicação: alarm_query, alarm_remove, alarm_set, calendar_query, calendar_remove, calendar_set"
+      },
+      {
+        "role": "user",
+        "content": "lembra-me da reunião de negócios às onze da manhã por favor"
+      },
+      {
+        "role": "assistant",
+        "content": "calendar_set"
+      },
+      {
+        "role": "user",
+        "content": "cancelar a consulta com o dentista esta semana"
+      },
+      {
+        "role": "assistant",
+        "content": "calendar_remove"
+      },
+      {
+        "role": "user",
+        "content": "a minha reunião de hoje foi reagendada"
+      },
+      {
+        "role": "assistant",
+        "content": "calendar_query"
+      },
+      {
+        "role": "user",
+        "content": "depois toca em ok"
+      },
+      {
+        "role": "assistant",
+        "content": "alarm_query"
+      },
+      {
+        "role": "user",
+        "content": "define um alarme para as aulas de dança duas horas antes de as aulas começarem"
+      },
+      {
+        "role": "assistant",
+        "content": "alarm_set"
+      },
+      {
+        "role": "user",
+        "content": "repõe o alarme"
+      },
+      {
+        "role": "assistant",
+        "content": "alarm_remove"
+      }
+    ]
+  },
+  "model": {
+    "name": "qwen2.5:3b",
+    "model": "qwen2.5:3b",
+    "modified_at": "2026-11-03T20:16:23.9369253-03:00",
+    "size": 1929912432,
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 2048,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 32,
+    "num_ctx": 2048
+  },
+  "ollama_version": "0.40.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.3"
+}

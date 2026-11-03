@@ -1,0 +1,419 @@
+{
+  "conditions": {
+    "zero": {
+      "n": 498,
+      "macro_f1": 0.6660580063289604,
+      "accuracy": 0.6847389558232931,
+      "invalid_rate": 0.002008032128514056,
+      "mean_input_tokens": 71.38152610441767,
+      "mean_elapsed_s": 0.04879994036715822,
+      "per_class": {
+        "alarm_query": {
+          "support": 34,
+          "precision": 0.45,
+          "recall": 0.2647058823529412,
+          "f1": 0.3333333333333333
+        },
+        "alarm_remove": {
+          "support": 21,
+          "precision": 0.7142857142857143,
+          "recall": 0.9523809523809523,
+          "f1": 0.8163265306122449
+        },
+        "alarm_set": {
+          "support": 41,
+          "precision": 0.2785714285714286,
+          "recall": 0.9512195121951219,
+          "f1": 0.430939226519337
+        },
+        "calendar_query": {
+          "support": 126,
+          "precision": 0.8712871287128713,
+          "recall": 0.6984126984126984,
+          "f1": 0.775330396475771
+        },
+        "calendar_remove": {
+          "support": 67,
+          "precision": 1.0,
+          "recall": 0.8805970149253731,
+          "f1": 0.9365079365079365
+        },
+        "calendar_set": {
+          "support": 209,
+          "precision": 0.8456375838926175,
+          "recall": 0.6028708133971292,
+          "f1": 0.7039106145251397
+        }
+      },
+      "confusion": {
+        "alarm_query": {
+          "alarm_query": 9,
+          "alarm_remove": 1,
+          "alarm_set": 24,
+          "calendar_query": 0,
+          "calendar_remove": 0,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "alarm_remove": {
+          "alarm_query": 0,
+          "alarm_remove": 20,
+          "alarm_set": 1,
+          "calendar_query": 0,
+          "calendar_remove": 0,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "alarm_set": {
+          "alarm_query": 0,
+          "alarm_remove": 0,
+          "alarm_set": 39,
+          "calendar_query": 0,
+          "calendar_remove": 0,
+          "calendar_set": 2,
+          "<invalid>": 0
+        },
+        "calendar_query": {
+          "alarm_query": 9,
+          "alarm_remove": 0,
+          "alarm_set": 8,
+          "calendar_query": 88,
+          "calendar_remove": 0,
+          "calendar_set": 21,
+          "<invalid>": 0
+        },
+        "calendar_remove": {
+          "alarm_query": 0,
+          "alarm_remove": 7,
+          "alarm_set": 0,
+          "calendar_query": 1,
+          "calendar_remove": 59,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "calendar_set": {
+          "alarm_query": 2,
+          "alarm_remove": 0,
+          "alarm_set": 68,
+          "calendar_query": 12,
+          "calendar_remove": 0,
+          "calendar_set": 126,
+          "<invalid>": 1
+        }
+      }
+    },
+    "few_42": {
+      "n": 498,
+      "macro_f1": 0.839568371123638,
+      "accuracy": 0.8112449799196787,
+      "invalid_rate": 0.008032128514056224,
+      "mean_input_tokens": 195.38152610441767,
+      "mean_elapsed_s": 0.05387047208924161,
+      "per_class": {
+        "alarm_query": {
+          "support": 34,
+          "precision": 0.8529411764705882,
+          "recall": 0.8529411764705882,
+          "f1": 0.8529411764705882
+        },
+        "alarm_remove": {
+          "support": 21,
+          "precision": 0.9523809523809523,
+          "recall": 0.9523809523809523,
+          "f1": 0.9523809523809523
+        },
+        "alarm_set": {
+          "support": 41,
+          "precision": 0.5064935064935064,
+          "recall": 0.9512195121951219,
+          "f1": 0.6610169491525424
+        },
+        "calendar_query": {
+          "support": 126,
+          "precision": 0.7651006711409396,
+          "recall": 0.9047619047619048,
+          "f1": 0.8290909090909091
+        },
+        "calendar_remove": {
+          "support": 67,
+          "precision": 0.9701492537313433,
+          "recall": 0.9701492537313433,
+          "f1": 0.9701492537313433
+        },
+        "calendar_set": {
+          "support": 209,
+          "precision": 0.9383561643835616,
+          "recall": 0.6555023923444976,
+          "f1": 0.7718309859154929
+        }
+      },
+      "confusion": {
+        "alarm_query": {
+          "alarm_query": 29,
+          "alarm_remove": 1,
+          "alarm_set": 3,
+          "calendar_query": 0,
+          "calendar_remove": 0,
+          "calendar_set": 1,
+          "<invalid>": 0
+        },
+        "alarm_remove": {
+          "alarm_query": 0,
+          "alarm_remove": 20,
+          "alarm_set": 0,
+          "calendar_query": 0,
+          "calendar_remove": 1,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "alarm_set": {
+          "alarm_query": 0,
+          "alarm_remove": 0,
+          "alarm_set": 39,
+          "calendar_query": 1,
+          "calendar_remove": 0,
+          "calendar_set": 1,
+          "<invalid>": 0
+        },
+        "calendar_query": {
+          "alarm_query": 2,
+          "alarm_remove": 0,
+          "alarm_set": 3,
+          "calendar_query": 114,
+          "calendar_remove": 0,
+          "calendar_set": 7,
+          "<invalid>": 0
+        },
+        "calendar_remove": {
+          "alarm_query": 0,
+          "alarm_remove": 0,
+          "alarm_set": 0,
+          "calendar_query": 2,
+          "calendar_remove": 65,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "calendar_set": {
+          "alarm_query": 3,
+          "alarm_remove": 0,
+          "alarm_set": 32,
+          "calendar_query": 32,
+          "calendar_remove": 1,
+          "calendar_set": 137,
+          "<invalid>": 4
+        }
+      }
+    },
+    "few_43": {
+      "n": 498,
+      "macro_f1": 0.7213046647067451,
+      "accuracy": 0.7068273092369478,
+      "invalid_rate": 0.002008032128514056,
+      "mean_input_tokens": 222.38152610441767,
+      "mean_elapsed_s": 0.052716170684023046,
+      "per_class": {
+        "alarm_query": {
+          "support": 34,
+          "precision": 0.5084745762711864,
+          "recall": 0.8823529411764706,
+          "f1": 0.6451612903225806
+        },
+        "alarm_remove": {
+          "support": 21,
+          "precision": 0.7,
+          "recall": 1.0,
+          "f1": 0.8235294117647058
+        },
+        "alarm_set": {
+          "support": 41,
+          "precision": 0.31896551724137934,
+          "recall": 0.9024390243902439,
+          "f1": 0.4713375796178344
+        },
+        "calendar_query": {
+          "support": 126,
+          "precision": 0.8099173553719008,
+          "recall": 0.7777777777777778,
+          "f1": 0.7935222672064778
+        },
+        "calendar_remove": {
+          "support": 67,
+          "precision": 1.0,
+          "recall": 0.8507462686567164,
+          "f1": 0.9193548387096774
+        },
+        "calendar_set": {
+          "support": 209,
+          "precision": 0.956140350877193,
+          "recall": 0.5215311004784688,
+          "f1": 0.6749226006191951
+        }
+      },
+      "confusion": {
+        "alarm_query": {
+          "alarm_query": 30,
+          "alarm_remove": 1,
+          "alarm_set": 3,
+          "calendar_query": 0,
+          "calendar_remove": 0,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "alarm_remove": {
+          "alarm_query": 0,
+          "alarm_remove": 21,
+          "alarm_set": 0,
+          "calendar_query": 0,
+          "calendar_remove": 0,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "alarm_set": {
+          "alarm_query": 2,
+          "alarm_remove": 0,
+          "alarm_set": 37,
+          "calendar_query": 1,
+          "calendar_remove": 0,
+          "calendar_set": 1,
+          "<invalid>": 0
+        },
+        "calendar_query": {
+          "alarm_query": 19,
+          "alarm_remove": 0,
+          "alarm_set": 5,
+          "calendar_query": 98,
+          "calendar_remove": 0,
+          "calendar_set": 4,
+          "<invalid>": 0
+        },
+        "calendar_remove": {
+          "alarm_query": 0,
+          "alarm_remove": 7,
+          "alarm_set": 0,
+          "calendar_query": 3,
+          "calendar_remove": 57,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "calendar_set": {
+          "alarm_query": 8,
+          "alarm_remove": 1,
+          "alarm_set": 71,
+          "calendar_query": 19,
+          "calendar_remove": 0,
+          "calendar_set": 109,
+          "<invalid>": 1
+        }
+      }
+    },
+    "few_44": {
+      "n": 498,
+      "macro_f1": 0.7078162936817485,
+      "accuracy": 0.6666666666666666,
+      "invalid_rate": 0.002008032128514056,
+      "mean_input_tokens": 216.38152610441767,
+      "mean_elapsed_s": 0.05269237068186264,
+      "per_class": {
+        "alarm_query": {
+          "support": 34,
+          "precision": 0.5,
+          "recall": 0.8823529411764706,
+          "f1": 0.6382978723404256
+        },
+        "alarm_remove": {
+          "support": 21,
+          "precision": 0.7777777777777778,
+          "recall": 1.0,
+          "f1": 0.875
+        },
+        "alarm_set": {
+          "support": 41,
+          "precision": 0.2708333333333333,
+          "recall": 0.9512195121951219,
+          "f1": 0.42162162162162165
+        },
+        "calendar_query": {
+          "support": 126,
+          "precision": 0.8482142857142857,
+          "recall": 0.753968253968254,
+          "f1": 0.7983193277310925
+        },
+        "calendar_remove": {
+          "support": 67,
+          "precision": 0.9836065573770492,
+          "recall": 0.8955223880597015,
+          "f1": 0.9375
+        },
+        "calendar_set": {
+          "support": 209,
+          "precision": 0.9354838709677419,
+          "recall": 0.41626794258373206,
+          "f1": 0.5761589403973509
+        }
+      },
+      "confusion": {
+        "alarm_query": {
+          "alarm_query": 30,
+          "alarm_remove": 0,
+          "alarm_set": 4,
+          "calendar_query": 0,
+          "calendar_remove": 0,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "alarm_remove": {
+          "alarm_query": 0,
+          "alarm_remove": 21,
+          "alarm_set": 0,
+          "calendar_query": 0,
+          "calendar_remove": 0,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "alarm_set": {
+          "alarm_query": 2,
+          "alarm_remove": 0,
+          "alarm_set": 39,
+          "calendar_query": 0,
+          "calendar_remove": 0,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "calendar_query": {
+          "alarm_query": 18,
+          "alarm_remove": 0,
+          "alarm_set": 7,
+          "calendar_query": 95,
+          "calendar_remove": 0,
+          "calendar_set": 6,
+          "<invalid>": 0
+        },
+        "calendar_remove": {
+          "alarm_query": 0,
+          "alarm_remove": 5,
+          "alarm_set": 0,
+          "calendar_query": 2,
+          "calendar_remove": 60,
+          "calendar_set": 0,
+          "<invalid>": 0
+        },
+        "calendar_set": {
+          "alarm_query": 10,
+          "alarm_remove": 1,
+          "alarm_set": 94,
+          "calendar_query": 15,
+          "calendar_remove": 1,
+          "calendar_set": 87,
+          "<invalid>": 1
+        }
+      }
+    }
+  },
+  "macro_f1_deltas": {
+    "few_42": 0.17351036479467763,
+    "few_43": 0.05524665837778475,
+    "few_44": 0.04175828735278808
+  },
+  "mean_delta": 0.09017177017508349,
+  "sample_sd_delta": 0.07248775795335222
+}

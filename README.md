@@ -53,6 +53,27 @@ Esse comando avalia os 498 exemplos de teste nas quatro condições, totalizando
 
 ## Arquivos e interpretação
 
+### Execução de referência
+
+O teste oficial foi executado no Windows 11 com Python 3.14.3, Ollama 0.40.14 e Qwen2.5 3B em GPU. O digest do modelo foi `357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b`. O comando abaixo usa IPv4 diretamente para evitar a demora de conexão observada no piloto com `localhost`.
+
+```sh
+python -B -u -c "import experimento as e; e.SERVER='http://127.0.0.1:11434/api/'; e.main()" 1.0/data/pt-PT.jsonl --split test --output results/teste-oficial
+```
+
+Compare o hash da base, o digest do modelo, as opções de geração, os IDs avaliados e as demonstrações com a [configuração de referência](referencia/config.json). O [arquivo de métricas](referencia/metrics.json) contém o resultado esperado para comparação.
+
+| Condição | Macro-F1 | Acurácia | Respostas inválidas |
+| --- | ---: | ---: | ---: |
+| Zero-shot | 66,61% | 68,47% | 1 |
+| Few-shot 42 | 83,96% | 81,12% | 4 |
+| Few-shot 43 | 72,13% | 70,68% | 1 |
+| Few-shot 44 | 70,78% | 66,67% | 1 |
+
+O teste usa 498 itens por condição. A execução em outro hardware ou versão do Ollama pode produzir diferenças mesmo com temperatura zero. Registre o ambiente e compare as métricas e as matrizes de confusão. Use os tempos da própria máquina para estimar o custo local.
+
+### Saídas de cada execução
+
 | Arquivo | Conteúdo |
 | --- | --- |
 | `config.json` | Hash do dataset, IDs na ordem avaliada, demonstrações e mensagens, digest do modelo, opções de geração, versões e plataforma. |
