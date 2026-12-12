@@ -1,7 +1,19 @@
-# IA II · Artigo 3
+# Classificação de Intenções em Português com LLMs
 
-**Classificação de intenções em português com LLMs**
-Comparação de prompts zero-shot e few-shot em comandos de alarmes e calendário do MASSIVE.
+Benchmark reproduzível comparando prompts **zero-shot** e **few-shot** na classificação de comandos de alarmes e calendário do dataset **Amazon MASSIVE** em português, usando **Qwen2.5 3B** via Ollama e apenas a biblioteca padrão do Python.
+
+## Principais resultados (execução de referência)
+
+Adicionar 1 demonstração rotulada por classe (few-shot) elevou o Macro-F1 do **Qwen2.5 3B** de **66,61%** (zero-shot) para até **83,96%** no teste oficial do MASSIVE (498 exemplos por condição, totalizando 1.992 chamadas).
+
+| Condição | Macro-F1 | Acurácia | Respostas inválidas |
+| --- | ---: | ---: | ---: |
+| Zero-shot | 66,61% | 68,47% | 1 |
+| Few-shot 42 | 83,96% | 81,12% | 4 |
+| Few-shot 43 | 72,13% | 70,68% | 1 |
+| Few-shot 44 | 70,78% | 66,67% | 1 |
+
+O teste oficial foi executado no Windows 11 com Python 3.14.3, Ollama 0.40.14 e Qwen2.5 3B em GPU (digest `357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b`). Veja a [configuração de referência](referencia/config.json) e o [arquivo de métricas](referencia/metrics.json).
 
 ## Pergunta e desenho
 
@@ -24,8 +36,8 @@ O recorte usa os cenários `alarm` e `calendar` da versão 1.0 do MASSIVE em por
 Você precisa de Git, Python 3.10 ou posterior, `curl`, `tar` e Ollama em execução. O código Python usa apenas a biblioteca padrão. O modelo proposto é Qwen2.5 3B, quantização Q4_K_M, com download de aproximadamente 1,9 GB. Use o mesmo digest de modelo para reproduzir uma execução. A duração depende do hardware.
 
 ```sh
-git clone https://github.com/Paulodemczuk/ia2-3artigo.git
-cd ia2-3artigo
+git clone https://github.com/Paulodemczuk/llm-intent-classification-pt.git
+cd llm-intent-classification-pt
 curl.exe --fail --location https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.0.tar.gz --output massive-1.0.tar.gz
 tar -xf massive-1.0.tar.gz 1.0/data/pt-PT.jsonl
 python -B -m unittest -v
@@ -53,24 +65,15 @@ Esse comando avalia os 498 exemplos de teste nas quatro condições, totalizando
 
 ## Arquivos e interpretação
 
-### Execução de referência
+### Reproduzindo a execução de referência
 
-O teste oficial foi executado no Windows 11 com Python 3.14.3, Ollama 0.40.14 e Qwen2.5 3B em GPU. O digest do modelo foi `357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b`. O comando abaixo usa IPv4 diretamente para evitar a demora de conexão observada no piloto com `localhost`.
+O comando abaixo usa IPv4 diretamente para evitar a demora de conexão observada no piloto com `localhost`:
 
 ```sh
 python -B -u -c "import experimento as e; e.SERVER='http://127.0.0.1:11434/api/'; e.main()" 1.0/data/pt-PT.jsonl --split test --output results/teste-oficial
 ```
 
-Compare o hash da base, o digest do modelo, as opções de geração, os IDs avaliados e as demonstrações com a [configuração de referência](referencia/config.json). O [arquivo de métricas](referencia/metrics.json) contém o resultado esperado para comparação.
-
-| Condição | Macro-F1 | Acurácia | Respostas inválidas |
-| --- | ---: | ---: | ---: |
-| Zero-shot | 66,61% | 68,47% | 1 |
-| Few-shot 42 | 83,96% | 81,12% | 4 |
-| Few-shot 43 | 72,13% | 70,68% | 1 |
-| Few-shot 44 | 70,78% | 66,67% | 1 |
-
-O teste usa 498 itens por condição. A execução em outro hardware ou versão do Ollama pode produzir diferenças mesmo com temperatura zero. Registre o ambiente e compare as métricas e as matrizes de confusão. Use os tempos da própria máquina para estimar o custo local.
+Compare o hash da base, o digest do modelo, as opções de geração, os IDs avaliados e as demonstrações com a [configuração de referência](referencia/config.json) e o [arquivo de métricas](referencia/metrics.json). O teste usa 498 itens por condição. A execução em outro hardware ou versão do Ollama pode produzir diferenças mesmo com temperatura zero. Registre o ambiente e compare as métricas e as matrizes de confusão. Use os tempos da própria máquina para estimar o custo local.
 
 ### Saídas de cada execução
 
@@ -90,3 +93,7 @@ Para o artigo, reporte o macro-F1 do zero-shot e dos três conjuntos few-shot, e
 - [FitzGerald et al., artigo original do MASSIVE](https://arxiv.org/abs/2204.08582)
 - [Qwen2.5 3B no Ollama](https://ollama.com/library/qwen2.5:3b)
 - [API de chat do Ollama](https://docs.ollama.com/api/chat)
+
+## Licença
+
+O código deste repositório está licenciado sob a licença [MIT](LICENSE). O dataset **Amazon MASSIVE** não é versionado neste repositório e segue sua própria licença ([CC BY 4.0](https://github.com/alexa/massive)).
